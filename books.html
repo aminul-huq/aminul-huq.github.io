@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Book reviews and future reading by Aminul Huq.">
+  <title>Books &amp; Reading · Aminul Huq</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/books.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav" aria-label="Primary navigation">
+    <a class="brand" href="index.html">Aminul Huq</a>
+    <div class="nav-links"><a href="index.html" class="">Home</a><a href="publications.html" class="">Publications</a><a href="teaching.html" class="">Teaching</a><a href="bio.html" class="">Bio</a><a href="books.html" class="active" aria-current="page">Books</a><a href="contact.html" class="">Contact</a></div>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+  </nav>
+</header>
+<div class="page-shell">
+  <aside class="sidebar">
+    <div class="profile-card">
+      <img class="profile-photo" src="assets/images/Aminul.png" alt="Aminul Huq">
+      <div>
+        <h2 class="profile-name">Aminul Huq</h2>
+        <p class="profile-role">Ph.D. Candidate · Computer Science & Engineering<br>University of Nevada, Reno</p>
+      </div>
+      <div class="profile-meta">
+        <span><span class="icon">⌖</span>Reno, Nevada</span>
+        <a href="mailto:aminul.huq11@gmail.com"><span class="icon">✉</span>Email</a>
+        <a href="https://scholar.google.com/citations?user=JTl6Bs8AAAAJ" target="_blank" rel="noopener"><span class="icon">◈</span>Google Scholar</a>
+        <a href="https://github.com/aminul-huq" target="_blank" rel="noopener"><span class="icon">⌘</span>GitHub</a>
+      </div>
+    </div>
+  </aside>
+  <main class="books-page">
+  <span class="hero-kicker">Beyond research</span>
+  <h1>Books &amp; Reading</h1>
+  <p class="lede">A collection of my book reviews and books I look forward to reading.</p>
+  <p id="books-status" role="status">Loading books…</p>
+  <noscript><p>Please enable JavaScript to view the collection.</p></noscript>
+  <section aria-labelledby="review-heading">
+    <div class="books-section-heading"><h2 id="review-heading">Book Reviews</h2><span id="review-count"></span></div>
+    <div id="review-grid" class="review-grid"></div>
+  </section>
+  <section aria-labelledby="reading-heading">
+    <div class="books-section-heading"><h2 id="reading-heading">To Be Read</h2><span id="reading-count"></span></div>
+    <div id="reading-grid" class="reading-grid"></div>
+  </section>
+  <p class="cover-credit">Cover images provided by <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a> unless locally supplied.</p>
+  <dialog id="book-dialog" class="book-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" aria-label="Close book details" autofocus>×</button>
+      <div class="dialog-header" id="dialog-header"></div>
+      <div id="dialog-tags" class="book-tags"></div>
+      <div id="dialog-review" class="dialog-review"></div>
+    </div>
+  </dialog>
+</main>
+</div>
+<footer class="site-footer"><div class="inner"><span>© 2026 Aminul Huq</span><span>Editorial academic design · Hosted on GitHub Pages</span></div></footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/books.js"></script>
+</body>
+</html>

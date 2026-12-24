@@ -17,3 +17,7 @@ The publication page is labeled **Selected Publications** and links to Google Sc
 ## Styling
 
 Edit `assets/css/style.css`. The main accent is `--accent: #245a8d;` near the top of the file.
+
+## Books & Reading
+
+See [BOOKS_GUIDE.md](BOOKS_GUIDE.md) for adding reviews, managing the reading list, and overriding cover images.
