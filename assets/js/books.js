@@ -28,7 +28,7 @@
     }
     const image = element('img');
     image.alt = `Cover of ${book.title}`;
-    image.loading = 'lazy';
+    image.loading = 'eager';
     image.decoding = 'async';
     image.hidden = true;
     let next = 0;
