@@ -21,27 +21,6 @@
     ]
   },
   {
-    "title": "Carl's Doomsday Scenario",
-    "author": "Matt Dinniman",
-    "isbn": "9780593820261",
-    "cover": "assets/images/books/carls_doomsday_scenario.jpg",
-    "status": "reviewed",
-    "tags": [
-      "LitRPG",
-      "Dark Humor",
-      "Adventure",
-      "Dungeon Crawler Carl",
-      "Fantasy",
-      "Action",
-      "Princess Donut"
-    ],
-    "review": [
-      "I have been wanting to get back into the dungeon with Carl and Princess Donut ever since I finished book one of the Dungeon Crawler Carl series. Book 2 is just as great, and it makes putting down the book really difficult. The quirky AI descriptions, along with great characters, make this book a good follow-up to the first book.",
-      "However, I was not impressed with the first quest that Carl and Donut encounter, but I really liked the second one. The new races and class choices for each crawler are great additions. Also, we get to see that Princess Donut is becoming more mature and expressing more emotions. Carl is a good tactician and planner, just as he was in the previous book.",
-      "This book only covers the third level of the dungeon, unlike the previous one, which covered two levels. The book ends with an ominous outlook for the future, and it encourages readers to move on to the next book in the series."
-    ]
-  },
-  {
     "title": "Dungeon Crawler Carl",
     "author": "Matt Dinniman",
     "isbn": "9780593820254",
@@ -60,6 +39,27 @@
 "Carl and Donut are really lovable characters. The initial animosity, specifically the master-and-servant relationship, grows into a friendship out of mutual respect and love (Carl being the manservant and Donut being the master!).",
 "The flow of the book is great. The author gave all the crawlers some individuality through their powers, which made me question what each crawler could do. I also liked that each boss battle was not just traditional hack-and-slash and had a bit of intellectual thinking alongside it.",
 "The world-building is great. Hats off to the writer for it. It genuinely makes me wonder what will happen on the next floors. Can Carl, Donut, and their new pet finish the dungeon crawl? Let's see how it ends."   
+    ]
+  },
+  {
+    "title": "Carl's Doomsday Scenario",
+    "author": "Matt Dinniman",
+    "isbn": "9780593820261",
+    "cover": "assets/images/books/carls_doomsday_scenario.jpg",
+    "status": "reviewed",
+    "tags": [
+      "LitRPG",
+      "Dark Humor",
+      "Adventure",
+      "Dungeon Crawler Carl",
+      "Fantasy",
+      "Action",
+      "Princess Donut"
+    ],
+    "review": [
+      "I have been wanting to get back into the dungeon with Carl and Princess Donut ever since I finished book one of the Dungeon Crawler Carl series. Book 2 is just as great, and it makes putting down the book really difficult. The quirky AI descriptions, along with great characters, make this book a good follow-up to the first book.",
+      "However, I was not impressed with the first quest that Carl and Donut encounter, but I really liked the second one. The new races and class choices for each crawler are great additions. Also, we get to see that Princess Donut is becoming more mature and expressing more emotions. Carl is a good tactician and planner, just as he was in the previous book.",
+      "This book only covers the third level of the dungeon, unlike the previous one, which covered two levels. The book ends with an ominous outlook for the future, and it encourages readers to move on to the next book in the series."
     ]
   },
   {
