@@ -204,4 +204,31 @@
     "tags": [],
     "review": []
   }
+  {
+    "title": "The Buffalo Hunter Hunter",
+    "author": "Stephen Graham Jones",
+    "isbn": "9781668075098",
+    "cover": "assets/images/books/the_buffalo_hunter_hunter.jpg",
+    "status": "to_read",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "The Last Contract of Isako",
+    "author": "Fonda Lee",
+    "isbn": "9780316568630",
+    "cover": "assets/images/books/the_last_contract_of_isako.webp",
+    "status": "to_read",
+    "tags": [],
+    "review": []
+  },
+  {
+    "title": "From The Library of Jurgen Leitner",
+    "author": "Jonathan Sims and Premee Mohamed",
+    "isbn": "9798217092635",
+    "cover": "assets/images/books/from_the_library_of_jurgen_leitner.jpg",
+    "status": "to_read",
+    "tags": [],
+    "review": []
+  }
 ]
