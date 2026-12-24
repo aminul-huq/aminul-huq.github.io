@@ -24,7 +24,7 @@
     "title": "Carl's Doomsday Scenario",
     "author": "Matt Dinniman",
     "isbn": "9780593820261",
-    "cover": "",
+    "cover": "assets/images/books/carls_doomsday_scenario.jpg",
     "status": "reviewed",
     "tags": [
       "LitRPG",
@@ -45,7 +45,7 @@
     "title": "Empire of the Damned",
     "author": "Jay Kristoff",
     "isbn": "9781250245335",
-    "cover": "",
+    "cover": "assets/images/books/empire_of_the_damned.jpg",
     "status": "reviewed",
     "tags": [
       "Dark Fantasy",
@@ -97,7 +97,7 @@
     "title": "Between Two Fires",
     "author": "Christopher Buehlman",
     "isbn": "9781250439208",
-    "cover": "",
+    "cover": "assets/images/books/between_two_fires.webp",
     "status": "to_read",
     "tags": [],
     "review": []
@@ -142,7 +142,7 @@
     "title": "Rage of the Dragon",
     "author": "Margaret Weis & Tracy Hickman",
     "isbn": "9780765319753",
-    "cover": "",
+    "cover": "assets/images/books/The_Rage_of_the_Dragon.webp",
     "status": "to_read",
     "tags": [],
     "review": []
@@ -151,7 +151,7 @@
     "title": "The Mustache",
     "author": "Emmanuel Carrère",
     "isbn": "9780020188704",
-    "cover": "",
+    "cover": "assets/images/books/The_moustache.jpg",
     "status": "to_read",
     "tags": [],
     "review": []
@@ -169,7 +169,7 @@
     "title": "The Novices of Lerna",
     "author": "Ángel Bonomini",
     "isbn": "9781945492853",
-    "cover": "",
+    "cover": "assets/images/books/The_Novices_of_Lerna.jpg",
     "status": "to_read",
     "tags": [],
     "review": []
@@ -178,7 +178,7 @@
     "title": "Empire of the Dawn",
     "author": "Jay Kristoff",
     "isbn": "9781250245373",
-    "cover": "",
+    "cover": "empire_of_the_dawn.webp",
     "status": "to_read",
     "tags": [],
     "review": []
